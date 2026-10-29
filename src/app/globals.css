@@ -305,7 +305,7 @@ body { font-size:18px; line-height:1.65; }
 .product-note { font-size:16px!important; }
 @media(max-width:1400px) {
  .trade-desktop-nav { display:none; }
- .nav-cta { margin-left:auto; }
+.nav-ctas { margin-left:auto; }
  .trade-menu { display:block; padding:14px 18px; font-size:15px; min-height:50px; background:white; border:1px solid var(--line); border-radius:3px; }
  .trade-mobile-nav { display:grid; grid-template-columns:1fr 1fr; gap:0; padding:20px 40px; border-top:1px solid var(--line); }
  .trade-mobile-nav a { padding:16px 8px; font-size:16px; }
@@ -489,3 +489,11 @@ body { font-size:18px; line-height:1.65; }
 .quick-enquiry-toggle > summary::-webkit-details-marker { display:none; }
 .quick-enquiry-toggle:not([open]) > .quick-enquiry-popup { display:none; }
 .quick-enquiry-toggle[open] > .quick-enquiry-popup { display:block; }
+
+.nav-ctas { display:flex; align-items:center; gap:18px; margin-left:0; }
+.nav-cta-buy { background:#063B24; color:#FFFFFF; }
+.nav-cta-buy:hover { background:#0A5C36; color:#FFFFFF; box-shadow:0 3px 10px #04301E22; }
+.mobile-buy-cta { display:none; }
+@media(max-width:1400px) { .nav-ctas { margin-left:auto; gap:12px; } }
+@media(max-width:800px) { .nav-ctas { margin-left:auto; gap:6px; } }
+@media(max-width:500px) { .nav-ctas { gap:4px; } .nav-cta-buy { display:none; } .mobile-buy-cta { display:block; background:#063B24; color:#FFFFFF; font-weight:750; margin:8px; padding:14px 12px!important; text-align:center; border-radius:4px; } }
